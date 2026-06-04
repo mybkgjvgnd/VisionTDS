@@ -51,7 +51,11 @@ For each token, the model retrieves a bounded set of delayed historical represen
 ## Architecture
 
 <p align="center">
-<img src="assets/visiontds_architecture.png" width="900">
+<img src="images/visiontds_architecture.png" width="1000">
+</p>
+
+<p align="center">
+<b>Figure 1.</b> Overview of VisionTDS. The architecture consists of stacked Time Delay System Recall (TDS) Blocks. Each TDS block integrates local perception, explicit delay-coordinate retrieval, and token-conditioned modulation through adaptive feature fusion. Multi-directional delay scanning further enables efficient modeling of spatial dependencies while maintaining linear sequence complexity.
 </p>
 
 ### Overall Pipeline
